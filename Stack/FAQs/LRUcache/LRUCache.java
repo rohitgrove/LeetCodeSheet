@@ -1,3 +1,5 @@
+import java.util.HashMap;
+
 public class LRUCache {
     private HashMap<Integer, Node> mpp;
     private int cap;
